@@ -92,3 +92,5 @@ Path | What's inside
 ## 📄 License
 
 Pear Music is free software under the GNU General Public License v3.0. You can use, change and share it; versions you share must stay open source under the same license.
+
+Copyright © Pear Music contributors. Forked from [LiquidTube](https://github.com/enes-github/LiquidTube) by enes-github, rebranded as Pear Music with stability improvements.
